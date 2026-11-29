@@ -8,7 +8,7 @@ Thanks for stopping by! 👋 I love building AI that people can actually trust, 
 Pull up a chair, look around, and say hi anytime.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aavonsameer)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Chat_with_my_AI-111827?style=for-the-badge&logo=render&logoColor=white)](https://genfolio-i7bx.onrender.com)
+[![Genfolio](https://img.shields.io/badge/Genfolio-Ask_my_AI_to_verify_me-111827?style=for-the-badge&logo=render&logoColor=white)](https://genfolio-i7bx.onrender.com)
 [![REGEN](https://img.shields.io/badge/REGEN-Live_demo-D4A72C?style=for-the-badge&logo=render&logoColor=white)](https://regen-engine.onrender.com)
 [![ORCID](https://img.shields.io/badge/ORCID-2_papers-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2302-9092)
 
@@ -18,7 +18,7 @@ Pull up a chair, look around, and say hi anytime.
 
 ## ⚡ The 10-second version
 
-🏆 **2× first place** &nbsp;·&nbsp; 👥 **leading a 30-engineer team** &nbsp;·&nbsp; 🧑‍🏫 **taught OS & system design to 100+ students** &nbsp;·&nbsp; 🛠️ **99.9% uptime for 50+ enterprise clients**
+🏆 **2× first place** &nbsp;·&nbsp; 👥 **GenAI lead: 28 engineers built on my work** &nbsp;·&nbsp; 🧑‍🏫 **taught OS & system design to 100+ students** &nbsp;·&nbsp; 🛠️ **99.9% uptime for 50+ enterprise clients**
 
 ---
 
@@ -28,7 +28,7 @@ Every row is the **problem**, what **I did**, and the **result**, with a link yo
 
 | | 🎯 Problem | 🔧 What I did | 📈 Result |
 | :-- | :-- | :-- | :-- |
-| **Saayam For All**<br>*GenAI Lead & Full-Stack, 2026–now* | A nonprofit "Uber for help" whose AI service kept returning **502s and empty answers** | Rebuilt failing endpoints to **fail honestly**, pinned API contracts with tests, fixed the deploy pipeline | **9 merged PRs** · first green deploy in months · **31 tests passing** · [see the PRs →](https://github.com/saayam-for-all/ai/pulls?q=is%3Apr+author%3Asameernagar-hub+is%3Amerged) |
+| **Saayam For All**<br>*GenAI Lead & Full-Stack, 2026–now* | A nonprofit "Uber for help" whose AI service kept returning **502s and empty answers**, including **US emergency numbers for users in India** | Lead the GenAI team: wrote **16 work items**, reviewed **32 PRs** from 22 contributors and merged **14**; rebuilt failing endpoints to **fail honestly** and made the test suite runnable | **28 engineers** built on my work · P0 safety fix shipped · suite now **741 tests** · [verify it on my Genfolio →](https://genfolio-i7bx.onrender.com/#impact) |
 | **Big Book Analytics**<br>*AI Engineer Intern, 2026* | Which financial platforms can actually be **integrated**? | Evaluated **4 platforms**, built a prototype integration layer | **+20%** data-interchange efficiency · [open-sourced →](https://github.com/sameernagar-hub/Open-Source-Tax-Tooling) |
 | **Cal State Fullerton**<br>*Teaching Associate, 2025–26* | 100+ CS students wrestling with **Operating Systems** | Taught OS internals and **system design**, ran debugging and design sessions | Where I learned system design deepest: **by teaching it** |
 | **Unthinkable Solutions**<br>*Software Engineer, 2021–24* | 50+ enterprise clients needing **always-on** systems | Shipped **15+ REST APIs**, event-driven pipelines, ops automation | **99.9% uptime** · queries **35% faster** · processing **22% faster** · manual work **−40%** |
@@ -106,7 +106,7 @@ Whether you're hiring, building, or just curious, my door is open. I reply to ev
 
 **Hiring** for SWE, AI or full-stack roles? &nbsp;→&nbsp; **[Message me on LinkedIn](https://www.linkedin.com/in/aavonsameer)**<br>
 **Want to contribute?** &nbsp;→&nbsp; **[Browse all my repos](https://github.com/sameernagar-hub?tab=repositories)** and pick whatever sparks your interest. Issues, PRs, ideas and first-timers: all welcome 💛<br>
-**Just curious?** &nbsp;→&nbsp; **[Ask my portfolio's AI](https://genfolio-i7bx.onrender.com)** anything about my work
+**Just curious?** &nbsp;→&nbsp; **[Ask my Genfolio's AI](https://genfolio-i7bx.onrender.com)** anything about my work, or ask it to verify a claim
 
 Thanks for reading. If something here helped you, a ⭐ goes a long way!
 
