@@ -17,10 +17,13 @@
 
 | On the receipt | The proof |
 | :-- | :-- |
+| **Shipping software since 2021,** starting with production APIs for enterprise clients at Unthinkable Solutions | [LinkedIn](https://www.linkedin.com/in/aavonsameer) |
+| **7 live projects,** several built with teams: [REGEN](https://regen-engine.onrender.com), [CLARITY](https://fdaapproval-pzpr.onrender.com/?trial=NCT05951205), [Immune](https://immune-two.vercel.app), [Pinocchio](https://pinocchio-agent-verifier.onrender.com/), [Oto.ai](https://oto-ai-memory-meets-motion.vercel.app), [PromptPilot](https://promptpilot-web.vercel.app/) and [Tax Tooling](https://executionlab.vercel.app) | Click to try |
 | **54 teammate PRs reviewed, 36 merged** as GenAI Lead at Saayam For All, a volunteer-run nonprofit | [Every one, listed](https://github.com/sameernagar-hub/genfolio/blob/main/docs/SAAYAM_RECORD.md) |
-| **P0 safety bug:** people in India were being shown US emergency numbers | [The fix, #175](https://github.com/saayam-for-all/ai/pull/175) |
-| **Thesis false alarms, 0.886 to 0.023** on a log anomaly benchmark | [Code and results](https://github.com/sameernagar-hub/anomaly-detection-workbench) |
-| **Two first-place hackathon wins** in 2026, both with teams | [AI Workflow Skill Builder](https://github.com/kklike32/Replace-Your-Human-with-AI-Skill) · [Oto.ai](https://github.com/KrishnaJ-bit/Memory_Meets_Motion) |
+| **P0 safety bug fixed:** people in India were being shown US emergency numbers | [The fix, #175](https://github.com/saayam-for-all/ai/pull/175) |
+| **Two first-place hackathon wins** in 2026, both with teams | [Skill Builder](https://github.com/kklike32/Replace-Your-Human-with-AI-Skill) · [Oto.ai](https://github.com/KrishnaJ-bit/Memory_Meets_Motion) |
+| **Two published papers** on sentiment analysis, IEEE and Springer | [ORCID](https://orcid.org/0009-0003-2302-9092) |
+| **38x fewer thesis false alarms:** the rate fell from 0.886 to 0.023 on a log anomaly benchmark | [Code and results](https://github.com/sameernagar-hub/anomaly-detection-workbench) |
 
 <details>
 <summary><b>The rest of the story</b></summary>
@@ -30,7 +33,6 @@
 - **Teaching Associate, Cal State Fullerton.** Taught Operating Systems to 100+ students over four semesters while earning my M.S. in Computer Science.
 - **[Pinocchio](https://github.com/akhiping/yc-greptile)** catches coding agents that claim work they didn't do. I built the detectors, commit veto and verify loop, with a team. [Live demo](https://pinocchio-agent-verifier.onrender.com/)
 - **At Saayam,** I also made the test suite runnable ([#178](https://github.com/saayam-for-all/ai/pull/178)). The team has since grown it to [1,593 passing tests](https://github.com/saayam-for-all/ai/actions/runs/52429436340).
-- **[Two published papers](https://orcid.org/0009-0003-2302-9092).**
 - **I work mostly in** Java, Spring Boot, Python, TypeScript, Kafka, PostgreSQL, AWS and Docker.
 
 </details>
