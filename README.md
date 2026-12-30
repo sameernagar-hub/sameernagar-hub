@@ -1,40 +1,38 @@
-# Sameer Nagar
+<a href="https://genfolio-i7bx.onrender.com/?ask=Why%20should%20we%20hire%20Sameer%3F">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameernagar-hub/sameernagar-hub/main/assets/hero-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sameernagar-hub/sameernagar-hub/main/assets/hero-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameernagar-hub/sameernagar-hub/main/assets/hero-dark.svg">
+    <img width="100%" alt="Sameer Nagar, backend and AI engineer. I build backends that stay up and AI that has to show its work. Ask my AI why you should hire me." src="https://raw.githubusercontent.com/sameernagar-hub/sameernagar-hub/main/assets/hero-light.svg">
+  </picture>
+</a>
 
-**Backend and AI engineer. GenAI Lead at [Saayam For All](https://github.com/saayam-for-all/ai).**<br>
-M.S. Computer Science, Cal State Fullerton. San Jose, CA. Open to full-time roles.
+### Or ask it something harder
 
-[**Interview my AI**](https://genfolio-i7bx.onrender.com) · [LinkedIn](https://www.linkedin.com/in/aavonsameer) · [Two published papers](https://orcid.org/0009-0003-2302-9092)
+<a href="https://genfolio-i7bx.onrender.com/?ask=Did%20AI%20write%20his%20code%3F"><img height="50" alt="Did AI write your code?" src="assets/ask-code.svg"></a> <a href="https://genfolio-i7bx.onrender.com/?ask=Does%20he%20know%20Kafka%3F"><img height="50" alt="Do you actually know Kafka?" src="assets/ask-kafka.svg"></a> <a href="https://genfolio-i7bx.onrender.com/?ask=How%20were%20people%20in%20India%20shown%20US%20emergency%20numbers%2C%20and%20how%20did%20Sameer%20fix%20it%3F"><img height="50" alt="How did India get US emergency numbers?" src="assets/ask-emergency.svg"></a> <a href="https://genfolio-i7bx.onrender.com/?ask=How%20does%20Sameer%20keep%20AI%20from%20making%20things%20up%3F"><img height="50" alt="How do you keep AI from making things up?" src="assets/ask-honest.svg"></a> <a href="https://genfolio-i7bx.onrender.com/?ask=What%20are%20the%20limits%20of%20his%20thesis%20result%3F"><img height="50" alt="What are the limits of your thesis?" src="assets/ask-thesis.svg"></a>
 
-## Leading GenAI at Saayam For All
+<sub>My AI naps when nobody is visiting, so the first click can take a moment to wake it.</sub>
 
-Saayam is a volunteer-run nonprofit platform that connects people who need help with volunteers who can give it. I lead its GenAI team.
+### Check the receipt
 
-- **Reviewed [54 pull requests](https://github.com/saayam-for-all/ai/pulls?q=is%3Apr+reviewed-by%3Asameernagar-hub+-author%3Asameernagar-hub)** from 28 contributors, and sent 16 of them back with requested changes.
-- **Merged 36 teammate pull requests**, 17 of them into `dev`.
-- **Wrote 18 work items**, 10 of them P1 or MVP.
-- **Fixed a P0 safety bug:** Emergency Contacts was giving people in India US numbers ([#175](https://github.com/saayam-for-all/ai/pull/175)).
-- **Made the test suite runnable** ([#178](https://github.com/saayam-for-all/ai/pull/178)). The team has since grown it to [1,593 passing tests](https://github.com/saayam-for-all/ai/actions/runs/52429436340).
+| On the receipt | The proof |
+| :-- | :-- |
+| **54 teammate PRs reviewed, 36 merged** as GenAI Lead at Saayam For All, a volunteer-run nonprofit | [Every one, listed](https://github.com/sameernagar-hub/genfolio/blob/main/docs/SAAYAM_RECORD.md) |
+| **P0 safety bug:** people in India were being shown US emergency numbers | [The fix, #175](https://github.com/saayam-for-all/ai/pull/175) |
+| **Thesis false alarms, 0.886 to 0.023** on a log anomaly benchmark | [Code and results](https://github.com/sameernagar-hub/anomaly-detection-workbench) |
+| **Two first-place hackathon wins** in 2026, both with teams | [AI Workflow Skill Builder](https://github.com/kklike32/Replace-Your-Human-with-AI-Skill) · [Oto.ai](https://github.com/KrishnaJ-bit/Memory_Meets_Motion) |
 
-Counted on December 28, 2026. [Every pull request is listed here](https://github.com/sameernagar-hub/genfolio/blob/main/docs/SAAYAM_RECORD.md).
-
-## Projects
-
-| | What it does | My part |
-| :-- | :-- | :-- |
-| **[REGEN](https://github.com/sameernagar-hub/regen-engine)**<br>[Live demo](https://regen-engine.onrender.com) | Finds jobs at the source, writes a truthful one-page resume for each, applies, and saves proof of every submission. Open source, MIT. | Designed and built all of it |
-| **[Genfolio](https://github.com/sameernagar-hub/genfolio)**<br>[Live](https://genfolio-i7bx.onrender.com) | My portfolio, with an AI you can interview. The matching evidence appears beside each answer. | Designed and built all of it |
-| **[CLARITY](https://github.com/sameernagar-hub/clarity)**<br>[Live demo](https://fdaapproval-pzpr.onrender.com/?trial=NCT05951205) | FDA-style review room for clinical trials | The review pipeline that ties every score to its evidence. Built with two others. |
-| **[Immune](https://github.com/sameernagar-hub/immune)**<br>[Live demo](https://immune-two.vercel.app) | Removes a false fact from an agent's memory, along with everything derived from it | Memory revocation. Built with two teammates. |
-| **[Pinocchio](https://github.com/akhiping/yc-greptile)**<br>[Live demo](https://pinocchio-agent-verifier.onrender.com/) | Catches coding agents that claim work they didn't do | The detectors, commit veto and verify loop. Built with a team. |
-| **[Anomaly Detection Workbench](https://github.com/sameernagar-hub/anomaly-detection-workbench)** | My M.S. thesis: log anomaly detection that holds up when the logs change | All of it. Benchmark false-positive rate went from 0.886 to 0.023. |
-
-**Two first-place hackathon wins in 2026**, both with teams: [AI Workflow Skill Builder](https://github.com/kklike32/Replace-Your-Human-with-AI-Skill) (Agentic Dev Tools, San Francisco) and [Oto.ai](https://github.com/KrishnaJ-bit/Memory_Meets_Motion) (Best Use of RocketRide, Memory Meets Motion).
-
-## Before this
+<details>
+<summary><b>The rest of the story</b></summary>
+<br>
 
 - **Software Engineer, Unthinkable Solutions (2021 to 2024).** Shipped 15+ production REST APIs for 50+ enterprise clients at 99.9% uptime, and made key queries 35% faster.
-- **Teaching Associate, Cal State Fullerton.** Taught Operating Systems to 100+ students over four semesters.
+- **Teaching Associate, Cal State Fullerton.** Taught Operating Systems to 100+ students over four semesters while earning my M.S. in Computer Science.
+- **[Pinocchio](https://github.com/akhiping/yc-greptile)** catches coding agents that claim work they didn't do. I built the detectors, commit veto and verify loop, with a team. [Live demo](https://pinocchio-agent-verifier.onrender.com/)
+- **At Saayam,** I also made the test suite runnable ([#178](https://github.com/saayam-for-all/ai/pull/178)). The team has since grown it to [1,593 passing tests](https://github.com/saayam-for-all/ai/actions/runs/52429436340).
+- **[Two published papers](https://orcid.org/0009-0003-2302-9092).**
+- **I work mostly in** Java, Spring Boot, Python, TypeScript, Kafka, PostgreSQL, AWS and Docker.
 
-**I work mostly in** Java, Spring Boot, Python, TypeScript, Kafka, PostgreSQL, AWS and Docker.
+</details>
 
-Hiring, or want to build something together? [Message me on LinkedIn](https://www.linkedin.com/in/aavonsameer).
+**Hiring?** [Message me on LinkedIn](https://www.linkedin.com/in/aavonsameer) or [interview my AI](https://genfolio-i7bx.onrender.com) first.
