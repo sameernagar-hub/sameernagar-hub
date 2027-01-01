@@ -19,6 +19,7 @@
 | :-- | :-- |
 | **Shipping software since 2021,** starting with production APIs for enterprise clients at Unthinkable Solutions | [LinkedIn](https://www.linkedin.com/in/aavonsameer) |
 | **7 live projects,** several built with teams: [REGEN](https://regen-engine.onrender.com), [CLARITY](https://fdaapproval-pzpr.onrender.com/?trial=NCT05951205), [Immune](https://immune-two.vercel.app), [Pinocchio](https://pinocchio-agent-verifier.onrender.com/), [Oto.ai](https://oto-ai-memory-meets-motion.vercel.app), [PromptPilot](https://promptpilot-web.vercel.app/) and [Tax Tooling](https://executionlab.vercel.app) | Click to try |
+| **1,439 job applications sent with saved proof** by REGEN, the engine I built, at 15.1 per active hour in December 2026 | [How it is counted](https://github.com/sameernagar-hub/regen-engine/wiki/Metrics) |
 | **54 teammate PRs reviewed, 36 merged** as GenAI Lead at Saayam For All, a volunteer-run nonprofit | [Every one, listed](https://github.com/sameernagar-hub/genfolio/blob/main/docs/SAAYAM_RECORD.md) |
 | **P0 safety bug fixed:** people in India were being shown US emergency numbers | [The fix, #175](https://github.com/saayam-for-all/ai/pull/175) |
 | **Two first-place hackathon wins** in 2026, both with teams | [Skill Builder](https://github.com/kklike32/Replace-Your-Human-with-AI-Skill) · [Oto.ai](https://github.com/KrishnaJ-bit/Memory_Meets_Motion) |
